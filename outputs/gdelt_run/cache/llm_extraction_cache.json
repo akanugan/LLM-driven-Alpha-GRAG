@@ -1,0 +1,212 @@
+{
+  "offline:d134a1e812e60065c3fda55549df8a3d4e01f6a692041b40d83a8e1b6bec3665": {
+    "article_id": "gdelt:2:20260318T144500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260318T144500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:4f7d16945796eda981807f867af1870c3e8cf5d49a8d7252132401d080b0938f": {
+    "article_id": "gdelt:4:20260304T141500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260304T141500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:9ed7399e046691050289fb07af77d70cdcf2e09a69917c1bdd3d71f21597c797": {
+    "article_id": "gdelt:9:20260106T184500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260106T184500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:9c9376f2a447eea2ec74b8f1380c6a4fcee60bfd875d6c66f84bc0a9199cf4a9": {
+    "article_id": "gdelt:13:20260113T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260113T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:f9456866eeec5ef3fb2a576b8e6a29dd9aca2913dbafb8e3fe3de08314de5c8d": {
+    "article_id": "gdelt:15:20260206T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260206T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:e1d7bd584263e6790ae09b90e465ab3f6e417a699bceb0291f04ac463fa955a3": {
+    "article_id": "gdelt:31:20260311T143000Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD",
+      "META"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260311T143000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:158a3e577ec6b59a4c76e4929d7fcbcfe26587246fbab4d78d4aa2f4af71838c": {
+    "article_id": "gdelt:33:20260204T103000Z",
+    "event_type": "earnings",
+    "entities": [],
+    "sentiment": 0.0,
+    "confidence": 0.6000000000000001,
+    "publication_dt_utc": "20260204T103000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:ea61e1e19ce85242fe416dc709baa61a2baf49079d8cde0e1c1ac9bc19099798": {
+    "article_id": "gdelt:35:20260215T144500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260215T144500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:9d6f150961d619f01c77ad585c40a4716c2003aed1e03fd98edf78a38d3945b0": {
+    "article_id": "gdelt:40:20251226T000000Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20251226T000000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:ec9af63186e035f04bea887de6701cf02216a9dcc4456d437a1e74f0fde29e86": {
+    "article_id": "gdelt:47:20260220T153000Z",
+    "event_type": "unknown",
+    "entities": [
+      "NVDA",
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260220T153000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:09bf5ea1d41a70a3026bcd357e12432a5332cc49adb6b1e9138d3d97ae2eaffa": {
+    "article_id": "gdelt:51:20260215T234500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260215T234500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:1ccd75d2420aec35fca2c542620d987eed983508f7f4ecea9c0ce6e1017b0960": {
+    "article_id": "gdelt:55:20260306T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260306T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:8a5689dfc096045e158daeb49e3cde22327ba2e804602ccb310d21b87c0a64d9": {
+    "article_id": "gdelt:59:20260204T123000Z",
+    "event_type": "earnings",
+    "entities": [],
+    "sentiment": 0.0,
+    "confidence": 0.6000000000000001,
+    "publication_dt_utc": "20260204T123000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:93b9a6c27db4abd54eec1b32d3885e52f13bcbb20e4785811cebd50518e2bda7": {
+    "article_id": "gdelt:63:20260105T224500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260105T224500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:e972f14b59ca8442920a770be2ecf3544a493f990350930c3c048aa07493c33d": {
+    "article_id": "gdelt:66:20260108T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260108T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  "offline:d2e92f608bc4ac233b906f88f937cab787d4b7664462dbdce2d23e1dc774df6c": {
+    "article_id": "gdelt:72:20251231T064500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20251231T064500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  }
+}

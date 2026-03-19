@@ -1,0 +1,67 @@
+run:
+  output_dir: "outputs/newsapi_run"
+  seed: 42
+
+data:
+  mode: "newsapi"
+  sample_news_path: "data/sample/sample_news.jsonl"
+  universe_path: "data/sample/tickers_universe.csv"
+  tickers_sector_path: "data/sample/tickers_sector.csv"
+  graph_relations_path: "data/sample/graph_relations.csv"
+
+  # Optional: price mode and backtest calendar
+  price_mode: "synthetic" # synthetic | yfinance
+  price_start: "2026-03-01"
+  price_end: "2026-03-31"
+
+  newsapi:
+    query: "stock market"
+    from_date: "2026-03-01"
+    to_date: "2026-03-31"
+    page_size: 100
+    max_articles: 200
+
+llm:
+  mode: "offline_heuristic" # offline_heuristic | openai
+  openai:
+    model: "gpt-4o-mini"
+    temperature: 0.2
+    max_output_tokens: 350
+
+graph_rag:
+  max_hops: 2
+  decay: 0.7
+  lambda_neighbor: 0.5
+
+alpha:
+  w1_sentiment: 0.45
+  w2_graph_propagation: 0.40
+  w3_event_weight: 0.15
+
+  time_decay_tau_days: 3.0
+
+  event_type_weights:
+    earnings: 1.2
+    guidance: 1.1
+    merger: 1.0
+    lawsuit: 1.1
+    supply_chain: 1.2
+    supply_disruption: 1.3
+    product: 0.9
+    macro: 0.6
+    unknown: 0.5
+
+  aggregation:
+    eps: 1e-9
+
+backtest:
+  top_frac: 0.2
+  bottom_frac: 0.2
+
+  execution_delay_days: 1
+  holding_period_days: 1
+  rebalance_frequency: "daily"
+
+  allow_short: true
+  risk_free_rate_annual: 0.0
+

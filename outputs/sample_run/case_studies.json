@@ -1,0 +1,95 @@
+[
+  {
+    "article_id": "n2",
+    "timestamp_utc": "2026-03-04T16:40:00Z",
+    "event_type": "supply_disruption",
+    "sentiment": -0.5666666666666667,
+    "confidence": 0.9500000000000001,
+    "entities": [
+      "NVDA",
+      "TSLA"
+    ],
+    "event_type_weight": 1.3,
+    "direct_entities": [
+      "NVDA",
+      "TSLA"
+    ],
+    "propagated_impacts_top": [
+      {
+        "ticker": "TSLA",
+        "graph_score": -0.7926958333333334
+      },
+      {
+        "ticker": "NVDA",
+        "graph_score": -0.6702250000000001
+      },
+      {
+        "ticker": "AMD",
+        "graph_score": -0.2543625
+      }
+    ],
+    "trade_day": "2026-03-05"
+  },
+  {
+    "article_id": "n4",
+    "timestamp_utc": "2026-03-08T18:20:00Z",
+    "event_type": "earnings",
+    "sentiment": 0.4000000000000001,
+    "confidence": 0.9500000000000001,
+    "entities": [
+      "AMD"
+    ],
+    "event_type_weight": 1.2,
+    "direct_entities": [
+      "AMD"
+    ],
+    "propagated_impacts_top": [
+      {
+        "ticker": "AMD",
+        "graph_score": 0.4731000000000001
+      },
+      {
+        "ticker": "NVDA",
+        "graph_score": 0.17955000000000004
+      }
+    ],
+    "trade_day": "2026-03-09"
+  },
+  {
+    "article_id": "n1",
+    "timestamp_utc": "2026-03-03T14:15:00Z",
+    "event_type": "earnings",
+    "sentiment": 0.35000000000000003,
+    "confidence": 0.9500000000000001,
+    "entities": [
+      "AAPL"
+    ],
+    "event_type_weight": 1.2,
+    "direct_entities": [
+      "AAPL"
+    ],
+    "propagated_impacts_top": [
+      {
+        "ticker": "AAPL",
+        "graph_score": 0.41396250000000007
+      },
+      {
+        "ticker": "MSFT",
+        "graph_score": 0.15710625000000003
+      },
+      {
+        "ticker": "AMZN",
+        "graph_score": 0.040731250000000004
+      },
+      {
+        "ticker": "GOOGL",
+        "graph_score": 0.040731250000000004
+      },
+      {
+        "ticker": "META",
+        "graph_score": 0.040731250000000004
+      }
+    ],
+    "trade_day": "2026-03-04"
+  }
+]

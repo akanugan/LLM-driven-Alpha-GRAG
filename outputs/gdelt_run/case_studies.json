@@ -1,0 +1,179 @@
+[
+  {
+    "article_id": "gdelt:2:20260318T144500Z",
+    "timestamp_utc": "20260318T144500Z",
+    "event_type": "unknown",
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "event_type_weight": 0.5,
+    "direct_entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "propagated_impacts_top": [
+      {
+        "ticker": "AAPL",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "MSFT",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "NVDA",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "GOOGL",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "META",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "TSLA",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "AMD",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "AMZN",
+        "graph_score": 0.0
+      }
+    ],
+    "trade_day": "2026-03-19"
+  },
+  {
+    "article_id": "gdelt:4:20260304T141500Z",
+    "timestamp_utc": "20260304T141500Z",
+    "event_type": "unknown",
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "event_type_weight": 0.5,
+    "direct_entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "propagated_impacts_top": [
+      {
+        "ticker": "AAPL",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "MSFT",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "NVDA",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "GOOGL",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "META",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "TSLA",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "AMD",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "AMZN",
+        "graph_score": 0.0
+      }
+    ],
+    "trade_day": "2026-03-05"
+  },
+  {
+    "article_id": "gdelt:4:20260304T141500Z",
+    "timestamp_utc": "20260304T141500Z",
+    "event_type": "unknown",
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "event_type_weight": 0.5,
+    "direct_entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "propagated_impacts_top": [
+      {
+        "ticker": "AAPL",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "MSFT",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "NVDA",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "GOOGL",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "META",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "TSLA",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "AMD",
+        "graph_score": 0.0
+      },
+      {
+        "ticker": "AMZN",
+        "graph_score": 0.0
+      }
+    ],
+    "trade_day": "2026-03-05"
+  }
+]

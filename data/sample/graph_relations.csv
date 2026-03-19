@@ -1,0 +1,8 @@
+from,to,relation_type
+NVDA,TSLA,supplier_customer
+XOM,TSLA,supplier_customer
+AAPL,META,supplier_customer
+AAPL,MSFT,competitors
+NVDA,AMD,competitors
+GOOGL,META,competitors
+AMZN,GOOGL,competitors

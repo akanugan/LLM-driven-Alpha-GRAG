@@ -1,0 +1,2 @@
+[console_scripts]
+llm-news-alpha = alpha_news_graph_rag.cli:main

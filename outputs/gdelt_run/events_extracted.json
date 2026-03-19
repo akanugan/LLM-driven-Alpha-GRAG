@@ -1,0 +1,275 @@
+[
+  {
+    "article_id": "gdelt:2:20260318T144500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260318T144500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:4:20260304T141500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260304T141500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:4:20260304T141500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260304T141500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:9:20260106T184500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260106T184500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:13:20260113T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260113T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:15:20260206T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260206T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:4:20260304T141500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260304T141500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:4:20260304T141500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "GOOGL",
+      "META",
+      "TSLA"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260304T141500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:31:20260311T143000Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD",
+      "META"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260311T143000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:33:20260204T103000Z",
+    "event_type": "earnings",
+    "entities": [],
+    "sentiment": 0.0,
+    "confidence": 0.6000000000000001,
+    "publication_dt_utc": "20260204T103000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:35:20260215T144500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260215T144500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:40:20251226T000000Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20251226T000000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:47:20260220T153000Z",
+    "event_type": "unknown",
+    "entities": [
+      "NVDA",
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260220T153000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:35:20260215T144500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260215T144500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:51:20260215T234500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AAPL"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260215T234500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:55:20260306T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260306T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:59:20260204T123000Z",
+    "event_type": "earnings",
+    "entities": [],
+    "sentiment": 0.0,
+    "confidence": 0.6000000000000001,
+    "publication_dt_utc": "20260204T123000Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:63:20260105T224500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260105T224500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:66:20260108T154500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20260108T154500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "gdelt:72:20251231T064500Z",
+    "event_type": "unknown",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.5,
+    "publication_dt_utc": "20251231T064500Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  }
+]

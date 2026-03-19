@@ -1,0 +1,125 @@
+[
+  {
+    "article_id": "n1",
+    "event_type": "earnings",
+    "entities": [
+      "AAPL"
+    ],
+    "sentiment": 0.35000000000000003,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-03T14:15:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n2",
+    "event_type": "supply_disruption",
+    "entities": [
+      "NVDA",
+      "TSLA"
+    ],
+    "sentiment": -0.5666666666666667,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-04T16:40:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n3",
+    "event_type": "lawsuit",
+    "entities": [
+      "JPM"
+    ],
+    "sentiment": -0.275,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-07T12:05:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n4",
+    "event_type": "earnings",
+    "entities": [
+      "AMD"
+    ],
+    "sentiment": 0.4000000000000001,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-08T18:20:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n5",
+    "event_type": "merger",
+    "entities": [
+      "AMZN"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.8,
+    "publication_dt_utc": "2026-03-10T13:35:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n6",
+    "event_type": "product",
+    "entities": [
+      "GOOGL",
+      "META"
+    ],
+    "sentiment": 0.0,
+    "confidence": 0.8,
+    "publication_dt_utc": "2026-03-12T09:55:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n7",
+    "event_type": "earnings",
+    "entities": [
+      "TSLA"
+    ],
+    "sentiment": -0.32,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-15T15:10:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n8",
+    "event_type": "earnings",
+    "entities": [
+      "XOM"
+    ],
+    "sentiment": 0.25,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-18T11:25:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n9",
+    "event_type": "lawsuit",
+    "entities": [
+      "META"
+    ],
+    "sentiment": -0.3,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-21T17:45:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  },
+  {
+    "article_id": "n10",
+    "event_type": "merger",
+    "entities": [
+      "NVDA",
+      "TSLA"
+    ],
+    "sentiment": -0.15000000000000002,
+    "confidence": 0.9500000000000001,
+    "publication_dt_utc": "2026-03-25T10:30:00Z",
+    "trading_effective_day": null,
+    "trade_day": null
+  }
+]
